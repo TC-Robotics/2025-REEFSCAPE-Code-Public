@@ -1,0 +1,3 @@
+[submodule "src/main/deploy/choreo"]
+	path = src/main/deploy/choreo
+	url = https://github.com/TC-Robotics/choreo-paths

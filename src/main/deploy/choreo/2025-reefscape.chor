@@ -1,0 +1,78 @@
+{
+ "name":"2025-reefscape",
+ "version":1,
+ "type":"Differential",
+ "variables":{
+  "expressions":{},
+  "poses":{}
+ },
+ "config":{
+  "frontLeft":{
+   "x":{
+    "exp":"11 in",
+    "val":0.2794
+   },
+   "y":{
+    "exp":"11 in",
+    "val":0.2794
+   }
+  },
+  "backLeft":{
+   "x":{
+    "exp":"-11 in",
+    "val":-0.2794
+   },
+   "y":{
+    "exp":"11 in",
+    "val":0.2794
+   }
+  },
+  "mass":{
+   "exp":"54.3 kg",
+   "val":54.3
+  },
+  "inertia":{
+   "exp":"8.03 kg m ^ 2",
+   "val":8.03
+  },
+  "gearing":{
+   "exp":"8.46",
+   "val":8.46
+  },
+  "radius":{
+   "exp":"7.62 cm",
+   "val":0.0762
+  },
+  "vmax":{
+   "exp":"3600 RPM",
+   "val":376.99111843077515
+  },
+  "tmax":{
+   "exp":"1.45 N * m",
+   "val":1.45
+  },
+  "cof":{
+   "exp":"0.72",
+   "val":0.72
+  },
+  "bumper":{
+   "front":{
+    "exp":"49 cm",
+    "val":0.49
+   },
+   "side":{
+    "exp":"42 cm",
+    "val":0.42
+   },
+   "back":{
+    "exp":"49 cm",
+    "val":0.49
+   }
+  },
+  "differentialTrackWidth":{
+   "exp":"58 cm",
+   "val":0.58
+  }
+ },
+ "generationFeatures":[]
+}
